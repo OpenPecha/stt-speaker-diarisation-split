@@ -342,15 +342,15 @@ class SpeakerDiarizationAndIdentification:
 if __name__ == "__main__":
     # Configuration
     auth_token = "hf_token"  # Your Hugging Face token
-    voice_print = "/home/gangagyatso/Desktop/work/stt-speaker-diarisation-split/data/voice_print/STT_GR_0001_0010_93600_to_106200.wav"
-    base_output_dir = "/home/gangagyatso/Desktop/work/stt-speaker-diarisation-split/results"
+    voice_print = "./data/voice_prints/STT_GR_0001_0010_93600_to_106200.wav"
+    base_output_dir = "./results"
     speaker_name = "GR"
     # Initialize the system
     system = SpeakerDiarizationAndIdentification(auth_token, voice_print, speaker_name, base_output_dir)
     system.load_models()
     
     # Process audio file
-    audio_path = "/home/gangagyatso/Desktop/work/stt-speaker-diarisation-split/data/full_audios/STT_GR_0001.wav"
+    audio_path = "./data/full_audios/STT_GR_0001.wav"
     result_df = system.process_audio(audio_path, threshold=0.60)
     
     # Display summary

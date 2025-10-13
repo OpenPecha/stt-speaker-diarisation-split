@@ -159,11 +159,11 @@ def process_all_audio_files(audio_folder, auth_token, voice_print_path, speaker_
 
 if __name__ == "__main__":
     # Configuration
-    audio_folder = "/home/gangagyatso/Desktop/work/stt-speaker-diarisation-split/data/full_audios"
+    audio_folder = "./data/full_audios"
     auth_token = "hf_token"  # Your Hugging Face token
-    voice_print = "/home/gangagyatso/Desktop/work/stt-speaker-diarisation-split/data/voice_print/STT_GR_0001_0010_93600_to_106200.wav"
+    voice_print = "./data/voice_prints/STT_GR_0001_0010_93600_to_106200.wav"
     speaker_name = "GR"
-    base_output_dir = "/home/gangagyatso/Desktop/work/stt-speaker-diarisation-split/results"
+    base_output_dir = "./results"
     
     # Process all audio files
     summary_df = process_all_audio_files(audio_folder, auth_token, voice_print, speaker_name, base_output_dir)
